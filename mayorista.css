@@ -68,16 +68,20 @@ body #site-header .filters-toggle-count[hidden] { display: none; }
 
 @media (max-width: 768px) {
   body #site-header .header-inner {
-    grid-template-columns: auto auto;
-    gap: 14px 12px;
-    padding: 14px 16px 16px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 12px 16px 12px;
   }
+  body #site-header .header-left { min-width: 0; }
   body #site-header .header-left { gap: 10px; }
   body #site-header .header-right { grid-column: 2 !important; }
   body #site-header .header-search {
     grid-column: 1 / -1 !important;
     grid-row: 2 !important;
     max-width: none;
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
   }
   body #site-header .header-search { flex-wrap: wrap; gap: 8px; }
   body #site-header .filters-toggle { height: 40px; padding: 0 12px; }
@@ -405,3 +409,9 @@ body.add-dialog-open .catalog-fab { display: none; }
 [data-extra-filter="color"][data-value="rosa"] { --swatch: #e6a7b3; }
 [data-extra-filter="color"][data-value="rojo"] { --swatch: linear-gradient(135deg, #c0313a 50%, #6e1f2b 50%); }
 [data-extra-filter="color"][data-value="otros"] { --swatch: conic-gradient(#b3323b, #d9a441, #5f6a3c, #1f2f4d, #b3323b); }
+
+/* ---------- Ajustes de celular ---------- */
+@media (max-width: 768px) {
+  /* El editor remoto fija el logo en 22px/9px y en celular empuja el carrito fuera de la pantalla. */
+  body #site-header .brand-name[data-edit-id] { font-size: 18px !important; letter-spacing: .26em !important; white-space: nowrap; }
+}
