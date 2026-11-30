@@ -415,3 +415,7 @@ body.add-dialog-open .catalog-fab { display: none; }
   /* El editor remoto fija el logo en 22px/9px y en celular empuja el carrito fuera de la pantalla. */
   body #site-header .brand-name[data-edit-id] { font-size: 18px !important; letter-spacing: .26em !important; white-space: nowrap; }
 }
+
+/* ---------- Precio por unidad ---------- */
+.card-price:not(:empty)::after,
+.modal-price:not(:empty)::after { content: " por unidad"; font-size: .78em; font-weight: 400; letter-spacing: .01em; opacity: .7; }
