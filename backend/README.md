@@ -1,4 +1,4 @@
-# Activación del panel BYE BYE
+# Activación del panel Mayorista 2027
 
 El catálogo público conserva su URL en GitHub Pages. `/admin/` es el panel.
 El modo `/admin/?preview=1` permite probar los formularios, pero nunca publica.
@@ -50,7 +50,7 @@ Verificación local: `node --test tests/catalog-admin.cjs`.
 
 ## Estado verificado el 12/11/2026
 
-- Proyecto conectado: `fkqiqyorfbihezpjfcru` (BYE BYE Catálogo).
+- Proyecto conectado: `fkqiqyorfbihezpjfcru` (catálogo Mayorista 2027).
 - La lectura pública de productos funciona y las ediciones se guardan en la nube.
 - La lectura anónima de `catalog_editors` está bloqueada (HTTP 401).
 - La suite de catálogo, administración y pedidos pasa completa.

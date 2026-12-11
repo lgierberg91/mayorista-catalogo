@@ -1,0 +1,6 @@
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+/pedidos/*
+  X-Robots-Tag: noindex, nofollow
+/manual/*
+  X-Robots-Tag: noindex, nofollow

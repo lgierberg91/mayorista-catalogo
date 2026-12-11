@@ -1,5 +1,5 @@
 /* ================================================
-   BYE BYE — Catálogo Verano 2027
+   Mayorista 2027 — Catálogo Verano 2027
    script.js — Catalog, Cart, PDF, WhatsApp
    ================================================ */
 
@@ -2431,7 +2431,7 @@ const winterSourceProducts = [
 
 products.push(...winterSourceProducts);
 
-// -- INVIERNO 2027: PRODUCCIÓN BYE BYE 2027 -----------------
+// -- INVIERNO 2027: PRODUCCIÓN MAYORISTA 2027 -----------------
 // Cada entrada conserva los datos comerciales del Excel. Los artículos con el
 // mismo nombre que una producción anterior reciben un id nuevo si cambia
 // cualquier color, talle, curva, empaque, cantidad, precio u orden.
@@ -2467,7 +2467,7 @@ function production2027Product(spec) {
     sizes: spec.sizes || [...new Set(rows.flatMap(row => Object.keys(row.sizePieces || {})))],
     driveLink: "",
     sourcePacking: spec.sourcePacking || "",
-    sourceWorkbook: spec.sourceWorkbook || "MP088 BYE BYE",
+    sourceWorkbook: spec.sourceWorkbook || "MP088",
     packaging: {
       totalPieces: spec.totalPieces ?? calculatedTotal,
       ...(spec.totalLabel ? { totalLabel: spec.totalLabel } : {}),
@@ -3116,7 +3116,7 @@ const legacyProduction2027Products = [
   ] })
 ];
 
-// Ingreso MP088 definitivo. Solo incluye artículos BYE BYE con precio y
+// Ingreso MP088 definitivo. Solo incluye artículos Mayorista 2027 con precio y
 // cantidad informados en los cuatro listados finales. QTY no se usa.
 const production2027Products = [
   production2027Product({ id: 110, name: "Morino", category: "HOMBRE", orderNumber: "226-290", sourcePacking: "CAJA POR COLOR", rows: [

@@ -1,4 +1,4 @@
-# BYE BYE — Centro de pedidos compartido
+# Mayorista 2027 — Centro de pedidos compartido
 
 La página funciona desde internet y no depende de la computadora ni de los
 archivos personales de Isabella. Pedidos, inventario y usuarios autorizados
@@ -9,7 +9,7 @@ Excel están incluidas en el sitio.
 
 ## 1. Cómo entrar
 
-1. Abrí **https://byebyeindumentaria.github.io/pedidos/** en Chrome, Safari,
+1. Abrí **https://www.mayorista2027.com.ar/pedidos/** en Chrome, Safari,
    Edge o Firefox.
 2. Ingresá con tu correo y contraseña.
 3. Si recibiste una invitación o un enlace de recuperación, abrilo y elegí

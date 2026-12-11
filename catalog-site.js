@@ -195,7 +195,7 @@
     if(!node){node=document.createElement('style');node.id='catalog-element-styles';document.head.append(node);}
     node.textContent=rules.join('\n');
   }
-  // La marca del sitio es Mayorista 2027: se limpia cualquier texto o logo heredado de BYE BYE.
+  // La marca del sitio es Mayorista 2027: se limpia cualquier texto o logo heredado de la marca anterior.
   function rebrand(settings){
     const fix=value=>value.replace(/bye\s*bye\s+mayorista/gi,'Mayorista 2027').replace(/cat[aá]logo mayorista[\s·]*bye\s*bye/gi,'Catálogo Mayorista 2027').replace(/bye\s*bye\s+indumentaria/gi,'Mayorista 2027').replace(/byebye_/gi,'Mayorista2027_').replace(/bye\s*bye/gi,'Mayorista 2027');
     const walk=node=>{if(Array.isArray(node))return node.map(walk);if(node&&typeof node==='object')return Object.fromEntries(Object.entries(node).map(([key,value])=>[key,/url|image/i.test(key)?value:walk(value)]));return typeof node==='string'?fix(node):node;};

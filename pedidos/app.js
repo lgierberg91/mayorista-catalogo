@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BYE BYE — Carga de Pedidos con base compartida
+   Mayorista 2027 — Carga de Pedidos con base compartida
    ==========================================================================
    Pedidos, inventario, precios importados y asociaciones se guardan en
    Supabase. El navegador conserva una copia de emergencia del borrador.
