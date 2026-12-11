@@ -50,7 +50,7 @@ Verificación local: `node --test tests/catalog-admin.cjs`.
 
 ## Estado verificado el 12/11/2026
 
-- Proyecto conectado: `fkqiqyorfbihezpjfcru` (catálogo Mayorista 2027).
+- Proyecto conectado: `ixzzbgbdaxpdphatnkxj` (org Mayorista2027, catálogo Mayorista 2027). Migrado el 11/12/2026 desde `fkqiqyorfbihezpjfcru`.
 - La lectura pública de productos funciona y las ediciones se guardan en la nube.
 - La lectura anónima de `catalog_editors` está bloqueada (HTTP 401).
 - La suite de catálogo, administración y pedidos pasa completa.
