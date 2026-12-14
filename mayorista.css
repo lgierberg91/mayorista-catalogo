@@ -419,3 +419,7 @@ body.add-dialog-open .catalog-fab { display: none; }
 /* ---------- Precio por unidad ---------- */
 .card-price:not(:empty)::after,
 .modal-price:not(:empty)::after { content: " por unidad"; font-size: .78em; font-weight: 400; letter-spacing: .01em; opacity: .7; }
+
+/* Pie mínimo: marca, texto y enlaces del panel (por ejemplo el mail de ventas) */
+.site-footer { padding-bottom: 96px; }
+.site-footer a[href^="mailto:"] { text-transform: none; letter-spacing: .04em; font-size: 14px; }
